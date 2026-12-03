@@ -1,15 +1,36 @@
 # Hey there, I'm Babongile Ncube! 👋
 
-I’m a 3rd-year ICT student at the University of Mpumalanga, majoring in App Development, with a passion for crafting epic games and web apps! 🎮💻 Currently diving into Android Development to bring my ideas to life on mobile.
+I'm an **ICT Application Development graduate from the University of Mpumalanga**, passionate about building practical software solutions, full-stack applications, and interactive games. I enjoy turning ideas into working products and exploring technologies that solve real-world problems. 💻
 
-## What I’m Up To
-- **Pixel Runner Game** (Python): A retro-style endless runner—dodge obstacles and chase high scores!  
-- **Cake E-Commerce Website** (JavaScript, HTML, PHP, CSS): A deliciously designed platform to order custom cakes.  
-- **Fighting Game** (Python, Pygame): A pixel-art brawler with stunning arenas—battle your way to glory!  
+I'm particularly interested in software development, application development, backend systems, and AI-powered applications.
 
-## Achievements
-- 🏆 Snagged 3rd place in a university Hackathon, flexing my coding chops.  
-- 🧑‍🏫 Tutoring Java and Python, helping peers level up their skills.  
+## What I'm Building 🚀
 
-## Let’s Connect
-I’m always up for collaborating on exciting projects or geeking out over code. Check out my repos and let’s build something amazing together! 🚀
+- **UMP Map App** – A campus navigation application built with React Native, Expo, Node.js, Express, and MongoDB. Developed as part of a team, contributing significantly to the mobile application and overall system.
+- **SpazaSafe** – An AI-assisted product authenticity application using barcode scanning, image capture, and AI-based assessment. Recognised with the *Best Built in Public* award at the Dreamflow Buildathon 2026.
+- **Guardian Runner** – A Python and Pygame indie game featuring custom gameplay mechanics, pixel-art elements, and an evolving narrative.
+- **V3X OCR** – A Python-based text extraction project exploring local OCR processing and document recognition.
+
+## Technologies & Tools 🛠️
+
+- **Languages:** Python, JavaScript, Java, SQL
+- **Frontend:** React, React Native, HTML, CSS, Tailwind CSS
+- **Backend:** Node.js, Express.js, FastAPI, REST APIs
+- **Databases:** MongoDB, PostgreSQL
+- **Other:** Git, GitHub, Expo, API Integration, Authentication
+
+## Achievements 🏆
+
+- **Best Built in Public** – Dreamflow Buildathon 2026, for SpazaSafe.
+- **Best Waste Management System** – GCC 2026, for a smart waste-management solution.
+- **2nd Place, Regional** – IBM Z Datathon 2025.
+- **Bronze Award** – MAISH 2025, as Scrum Master for an AI-powered smart plant monitoring solution.
+- **Bronze Award** – MAISH 2024.
+- **Merit Award** – University of Mpumalanga, 2024.
+- Java and Python peer tutor, supporting fellow ICT students in developing their programming skills.
+
+## A Little More About Me
+
+Beyond writing code, I enjoy problem-solving, experimenting with new technologies, developing games, and collaborating with other developers. I'm continuously improving my skills and building projects that demonstrate what software can accomplish.
+
+I'm open to **graduate opportunities, junior developer roles, and collaborative software projects**.
